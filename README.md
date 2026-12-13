@@ -103,6 +103,8 @@ The precursor tree preserved at [`systemmonitor/`](https://github.com/dparksport
 | "What does it send about me?" | Nothing, by default. (The one optional anonymous count is off unless you say yes.) |
 | "I blocked something and the internet broke" | Breathe. The 🚑 **Restore Internet** button undoes every block the app made, in one click. |
 
-## License
+---
 
-[Apache-2.0](LICENSE). Free to use, free to read, free to leave.
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
